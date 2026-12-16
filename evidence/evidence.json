@@ -1,0 +1,164 @@
+{
+  "project": "Python_Final_Project",
+  "tokenizer_exact_match": true,
+  "tokens_shape": [
+    10,
+    77
+  ],
+  "image_embedding_error": {
+    "max_abs": 4.023313522338867e-07,
+    "mean_abs": 6.076847371971895e-08,
+    "elements": 5120,
+    "beyond_test_tolerance": 0
+  },
+  "text_embedding_error": {
+    "max_abs": 2.3096799850463867e-07,
+    "mean_abs": 4.333447480853181e-08,
+    "elements": 5120,
+    "beyond_test_tolerance": 0
+  },
+  "contrastive_loss": 1.2921942248535493e-05,
+  "image_embeddings_shape": [
+    10,
+    512
+  ],
+  "text_embeddings_shape": [
+    10,
+    512
+  ],
+  "image_embedding_norm_range": [
+    0.9999999403953552,
+    1.0
+  ],
+  "text_embedding_norm_range": [
+    0.9999999403953552,
+    1.0
+  ],
+  "gallery_size": 10,
+  "cases": [
+    {
+      "case_id": "T2I-01",
+      "direction": "text_to_image",
+      "query_index": 0,
+      "correct": true,
+      "top1_headline": "For Naomi Watts, Art Is Like a Tattoo. She Explains How.",
+      "top1_caption": "Naomi Watts at home with “Swing,” a 2011 work in graphite and ink on paper by Alison Simmons, left, and “Tumbling Boy” by Scott Avett.",
+      "top1_score": 0.7769127488136292,
+      "top2_score": 0.6603348851203918,
+      "margin": 0.1165778636932373,
+      "top1_index": 0
+    },
+    {
+      "case_id": "T2I-02",
+      "direction": "text_to_image",
+      "query_index": 1,
+      "correct": true,
+      "top1_headline": "Celebrating America, Scoop by Frosty Scoop",
+      "top1_caption": "At Island Pops, soursop and rum raisin ice creams are served beneath a sorbet of sorrel, the flowers steeped with cinnamon and cloves — a memory of a Caribbean Christmas.",
+      "top1_score": 0.7937791347503662,
+      "top2_score": 0.6070178747177124,
+      "margin": 0.1867612600326538,
+      "top1_index": 1
+    },
+    {
+      "case_id": "T2I-03",
+      "direction": "text_to_image",
+      "query_index": 2,
+      "correct": true,
+      "top1_headline": "Was Mary Todd Lincoln Driven 'Mad' by a Vitamin Deficiency?",
+      "top1_caption": "Mary Todd Lincoln, around 1863.",
+      "top1_score": 0.7799065113067627,
+      "top2_score": 0.5833296775817871,
+      "margin": 0.19657683372497559,
+      "top1_index": 2
+    },
+    {
+      "case_id": "T2I-04",
+      "direction": "text_to_image",
+      "query_index": 3,
+      "correct": true,
+      "top1_headline": "Millennial Moms-to-Be Don't Hide the Bump",
+      "top1_caption": "Hatch, a modern maternity shop on Bleecker Street.",
+      "top1_score": 0.743206799030304,
+      "top2_score": 0.6370419263839722,
+      "margin": 0.10616487264633179,
+      "top1_index": 3
+    },
+    {
+      "case_id": "T2I-05",
+      "direction": "text_to_image",
+      "query_index": 4,
+      "correct": true,
+      "top1_headline": "Using the Airbnb Model to Protect the Environment",
+      "top1_caption": "Migratory dunlins flying over a field flooded as part of the Nature Conservancy’s BirdReturns program.",
+      "top1_score": 0.7797075510025024,
+      "top2_score": 0.5763962268829346,
+      "margin": 0.20331132411956787,
+      "top1_index": 4
+    },
+    {
+      "case_id": "I2T-01",
+      "direction": "image_to_text",
+      "query_index": 5,
+      "correct": true,
+      "top1_headline": "The Athletic Lays Off 8 Percent of Staff",
+      "top1_caption": "Alex Mather, left, and Adam Hansmann, co-founders of the subscription-based sports news website, The Athletic, pose for a portrait in their headquarters in San Francisco in 2017.",
+      "top1_score": 0.7936139702796936,
+      "top2_score": 0.5551796555519104,
+      "margin": 0.2384343147277832,
+      "top1_index": 5
+    },
+    {
+      "case_id": "I2T-02",
+      "direction": "image_to_text",
+      "query_index": 6,
+      "correct": true,
+      "top1_headline": "Weekend Auto Calendar: Pebble, Pebble Everywhere",
+      "top1_caption": "According to RM Auctions' presale estimate, this 1948 Tucker 48 could sell for as much as $1.6 million.",
+      "top1_score": 0.789882242679596,
+      "top2_score": 0.6070178747177124,
+      "margin": 0.18286436796188354,
+      "top1_index": 6
+    },
+    {
+      "case_id": "I2T-03",
+      "direction": "image_to_text",
+      "query_index": 7,
+      "correct": true,
+      "top1_headline": "In Chengdu, Finding Peace in Parks and Heat in Cuisine",
+      "top1_caption": "A panda relaxing at the Chengdu Research Base of Giant Panda Breeding.",
+      "top1_score": 0.8118863105773926,
+      "top2_score": 0.5866823196411133,
+      "margin": 0.2252039909362793,
+      "top1_index": 7
+    },
+    {
+      "case_id": "I2T-04",
+      "direction": "image_to_text",
+      "query_index": 8,
+      "correct": true,
+      "top1_headline": "Met Museum Plans Michelangelo Exhibition",
+      "top1_caption": "\"Archers Shooting at a Herm\" is one of the 150 drawings by Michelangelo that will be on display this fall at the Metropolitan Museum of Art.",
+      "top1_score": 0.7778441309928894,
+      "top2_score": 0.6239008903503418,
+      "margin": 0.1539432406425476,
+      "top1_index": 8
+    },
+    {
+      "case_id": "I2T-05",
+      "direction": "image_to_text",
+      "query_index": 9,
+      "correct": true,
+      "top1_headline": "Preserving the Past for Museum Visitors of the Future",
+      "top1_caption": "A still from a video shows Lydia Vagts, a painting conservator at the Museum of Fine Arts, Boston, with “Houses at Auvers” by van Gogh.",
+      "top1_score": 0.7751463055610657,
+      "top2_score": 0.67894446849823,
+      "margin": 0.0962018370628357,
+      "top1_index": 9
+    }
+  ],
+  "cases_passed": 10,
+  "parameter_count": 151277313,
+  "load_seconds": 0.7407783000016934,
+  "encode_seconds": 10.203309500000614
+}

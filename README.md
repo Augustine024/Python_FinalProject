@@ -26,6 +26,14 @@ Python_FinalProject/
 ├── README.md
 ├── .gitignore
 ├── .gitattributes        # Git LFS 规则：openclip.npz
+├── evidence/
+│   ├── evidence.py          # 重新计算报告指标的证据脚本
+│   ├── evidence.json        # 证据脚本的结构化输出
+│   ├── evidence_output.txt  # 证据脚本的可读输出
+│   ├── make_retrieval_figure.py
+│   ├── official-check.log   # 最终 test.py --check 输出
+│   ├── report_numbers.txt   # 报告数字台账
+│   └── retrieval_examples.png
 └── demo_data/
     ├── README.md
     ├── cases.json          # 10 个 curated 检索案例
@@ -74,6 +82,19 @@ PASS: symmetric CLIP loss = 1.2921942248535493e-05
 ...
 Passed 10/10 curated examples; 10 candidates; this is not dataset accuracy.
 ```
+
+## 证据与复现
+
+`evidence/` 保存实验报告用到的可复现证据：
+
+- `evidence.py`：只读地导入本仓库的 `CLIP`，重新计算 token 一致性、图像和文本嵌入误差、对称 CLIP loss 以及 10 个案例的 top-1 余弦分数，不会修改源码。在仓库根目录运行：
+  ```powershell
+  python evidence/evidence.py
+  ```
+  输出写入 `evidence/evidence.json` 和 `evidence/evidence_output.txt`。运行前需要先完成 `git lfs pull` 并安装依赖。
+- `report_numbers.txt`：报告引用的数值台账（包含修复前、修复后的数字）。
+- `official-check.log`：最终 `python test.py --check` 的输出（10/10 curated cases）。
+- `make_retrieval_figure.py`：根据 `evidence.json` 和 `demo_data/` 重新生成检索示例图 `retrieval_examples.png`；重新绘图需要 matplotlib，主程序 `test.py` 不需要。
 
 ## 数据与验证范围
 

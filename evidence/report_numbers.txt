@@ -1,0 +1,11 @@
+[tokenization] 10×77, exact match with teacher reference (np.array_equal)
+[image embeddings] 10×512, max abs 4.023313522338867e-07, mean abs 6.076847371971895e-08; elements beyond test tolerance 0/5120 (rtol=5e-4, atol=5e-5)
+[text embeddings] 10×512, max abs 2.3096799850463867e-07, mean abs 4.333447480853181e-08; elements beyond test tolerance 0/5120 (rtol=5e-4, atol=5e-5)
+[CLIP loss] 1.292194224853549e-05
+[retrieval] 10/10 curated cases top-1 correct; gallery = 10 candidates; top-1 cosine range 0.743206799030304–0.8118863105773926; top1-top2 margin range 0.0962018370628357–0.2384343147277832
+[parameters] 151,277,313 (sum of supplied FP32 weight tensors)
+[embedding norms] image 0.9999999403953552–1.0; text 0.9999999403953552–1.0
+[before fix] official test failed at image embeddings: 5099/5120 elements beyond tolerance, max abs 0.31045112
+[after fix] official test exit 0; elapsed 19.71 s on this machine
+[interface] starter vs current AST signatures: image_encoder 17 / text_encoder 4 / clip 7, 0 differences; test.py, preprocess_image.py, preprocess_text.py, README.md unchanged
+[command] python -B test.py --check (read-only; 29 project-file hashes identical before/after)

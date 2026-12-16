@@ -1,0 +1,21 @@
+project: Python_Final_Project
+tokenizer_exact_match: True (10, 77)
+image_embedding_error: {"max_abs": 4.023313522338867e-07, "mean_abs": 6.076847371971895e-08, "elements": 5120, "beyond_test_tolerance": 0}
+text_embedding_error: {"max_abs": 2.3096799850463867e-07, "mean_abs": 4.333447480853181e-08, "elements": 5120, "beyond_test_tolerance": 0}
+contrastive_loss: 1.292194224853549e-05
+image embedding norms: [0.9999999403953552, 1.0]
+text embedding norms: [0.9999999403953552, 1.0]
+parameter_count: 151277313
+cases_passed: 10/10
+model_load_seconds: 0.74
+encode_seconds: 10.20
+T2I-01 text_to_image correct=True top1=0.776913 top2=0.660335 margin=0.116578 | For Naomi Watts, Art Is Like a Tattoo. She Explains How.
+T2I-02 text_to_image correct=True top1=0.793779 top2=0.607018 margin=0.186761 | Celebrating America, Scoop by Frosty Scoop
+T2I-03 text_to_image correct=True top1=0.779907 top2=0.583330 margin=0.196577 | Was Mary Todd Lincoln Driven 'Mad' by a Vitamin Deficiency?
+T2I-04 text_to_image correct=True top1=0.743207 top2=0.637042 margin=0.106165 | Millennial Moms-to-Be Don't Hide the Bump
+T2I-05 text_to_image correct=True top1=0.779708 top2=0.576396 margin=0.203311 | Using the Airbnb Model to Protect the Environment
+I2T-01 image_to_text correct=True top1=0.793614 top2=0.555180 margin=0.238434 | The Athletic Lays Off 8 Percent of Staff
+I2T-02 image_to_text correct=True top1=0.789882 top2=0.607018 margin=0.182864 | Weekend Auto Calendar: Pebble, Pebble Everywhere
+I2T-03 image_to_text correct=True top1=0.811886 top2=0.586682 margin=0.225204 | In Chengdu, Finding Peace in Parks and Heat in Cuisine
+I2T-04 image_to_text correct=True top1=0.777844 top2=0.623901 margin=0.153943 | Met Museum Plans Michelangelo Exhibition
+I2T-05 image_to_text correct=True top1=0.775146 top2=0.678944 margin=0.096202 | Preserving the Past for Museum Visitors of the Future
