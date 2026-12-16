@@ -84,3 +84,9 @@ Passed 10/10 curated examples; 10 candidates; this is not dataset accuracy.
 ## 代码来源
 
 图像编码器框架、文本编码器框架、CLIP 目标函数、预处理、测试程序和演示数据均由课程提供；本仓库完成了课程指定的 TODO 实现，并保留了原始接口与调用方式。
+
+## 本人贡献与 AI 使用说明
+
+本人完成了课程框架中 TODO-01 至 TODO-09 的代码实现与整理，并在调试中修正了图像塔 CLS 输出中 pre-Norm 与 post-Norm 混用的问题；最终代码、运行结果和报告内容由本人复核确认。
+
+本实验在问题定位、仓库提交和交互学习分析代码过程中使用了 DeepSeek Harness 的 AI 助手。
