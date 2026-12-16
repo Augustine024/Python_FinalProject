@@ -13,6 +13,3 @@ Thumbs.db
 # Local virtual environments
 .venv/
 venv/
-
-# Large course-provided model weight; obtain separately (see README)
-openclip.npz

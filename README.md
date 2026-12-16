@@ -22,9 +22,10 @@ Python_FinalProject/
 ├── preprocess_text.py      # 课程提供：BPE 分词与 padding
 ├── test.py                 # 课程提供：参考检查与检索入口
 ├── data.csv                # 20,000 条源记录（随仓库提供）
-├── openclip.npz            # 课程提供的模型权重，不在仓库中，见下文
+├── openclip.npz            # 课程提供的模型权重（Git LFS 管理）
 ├── README.md
 ├── .gitignore
+├── .gitattributes        # Git LFS 规则：openclip.npz
 └── demo_data/
     ├── README.md
     ├── cases.json          # 10 个 curated 检索案例
@@ -33,7 +34,7 @@ Python_FinalProject/
     └── images/             # 10 张演示图片
 ```
 
-`.gitignore` 已排除 `__pycache__/`、`*.pyc` 和 `openclip.npz`；这些本地缓存与大型权重文件不纳入提交仓库。`data.csv`、`demo_data/` 和源码文件保留。
+`.gitignore` 已排除 `__pycache__/`、`*.pyc` 和编辑器/虚拟环境文件；`openclip.npz` 由 Git LFS 管理。`data.csv`、`demo_data/` 和源码文件保留。
 
 ## 环境与安装
 
@@ -43,13 +44,16 @@ Python_FinalProject/
 python -m pip install numpy==1.26.4 pillow==13.0.0
 ```
 
-## 模型权重（不在仓库中）
+## 模型权重（Git LFS）
 
-`openclip.npz` 是课程提供的单个微调 OpenCLIP ViT-B-32 权重文件（151,277,313 个 FP32 参数，约 613 MB），超过 GitHub 单文件大小限制，因此没有放入仓库。运行前请从课程附件获取该文件，并放在本目录（与 `test.py` 同级）：
+`openclip.npz` 是课程提供的单个微调 OpenCLIP ViT-B-32 权重文件（151,277,313 个 FP32 参数，约 613 MB），通过 Git LFS 随仓库提供。首次克隆后请执行：
 
-```text
-Python_FinalProject/openclip.npz
+```powershell
+git lfs install
+git lfs pull
 ```
+
+完成后权重位于项目根目录（与 `test.py` 同级）。如果本地已经从课程附件获得权重，也可以直接覆盖该文件。
 
 ## 运行方式
 
