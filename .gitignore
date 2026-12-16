@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Editor / OS files
+.idea/
+.vscode/
+__MACOSX/
+.DS_Store
+Thumbs.db
+
+# Local virtual environments
+.venv/
+venv/
+
+# Large course-provided model weight; obtain separately (see README)
+openclip.npz
