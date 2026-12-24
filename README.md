@@ -31,9 +31,11 @@ Python_FinalProject/
 │   ├── evidence.json        # 证据脚本的结构化输出
 │   ├── evidence_output.txt  # 证据脚本的可读输出
 │   ├── make_retrieval_figure.py
+│   ├── make_similarity_heatmap.py
 │   ├── official-check.log   # 最终 test.py --check 输出
 │   ├── report_numbers.txt   # 报告数字台账
-│   └── retrieval_examples.png
+│   ├── retrieval_examples.png
+│   └── similarity_heatmap.png
 └── demo_data/
     ├── README.md
     ├── cases.json          # 10 个 curated 检索案例
@@ -95,6 +97,7 @@ Passed 10/10 curated examples; 10 candidates; this is not dataset accuracy.
 - `report_numbers.txt`：报告引用的数值台账（包含修复前、修复后的数字）。
 - `official-check.log`：最终 `python test.py --check` 的输出（10/10 curated cases）。
 - `make_retrieval_figure.py`：根据 `evidence.json` 和 `demo_data/` 重新生成检索示例图 `retrieval_examples.png`；重新绘图需要 matplotlib，主程序 `test.py` 不需要。
+- `make_similarity_heatmap.py`：用当前学生 NumPy 模型重新计算 10×10 demo 余弦相似度矩阵，并生成 `similarity_heatmap.png`（固定 0–1 色标、圈出对角线）。运行 `python evidence/make_similarity_heatmap.py`；重新绘图需要 matplotlib。
 
 ## 数据与验证范围
 

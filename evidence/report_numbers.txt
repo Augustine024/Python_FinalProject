@@ -5,6 +5,7 @@
 [retrieval] 10/10 curated cases top-1 correct; gallery = 10 candidates; top-1 cosine range 0.743206799030304–0.8118863105773926; top1-top2 margin range 0.0962018370628357–0.2384343147277832
 [parameters] 151,277,313 (sum of supplied FP32 weight tensors)
 [embedding norms] image 0.9999999403953552–1.0; text 0.9999999403953552–1.0
+[similarity heatmap] 10×10 demo matrix; diagonal is row/column top-1 for 10/10 rows and 10/10 columns; rendered by evidence/make_similarity_heatmap.py to evidence/similarity_heatmap.png
 [before fix] official test failed at image embeddings: 5099/5120 elements beyond tolerance, max abs 0.31045112
 [after fix] official test exit 0; elapsed 19.71 s on this machine
 [interface] starter vs current AST signatures: image_encoder 17 / text_encoder 4 / clip 7, 0 differences; test.py, preprocess_image.py, preprocess_text.py, README.md unchanged
