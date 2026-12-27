@@ -113,4 +113,4 @@ Passed 10/10 curated examples; 10 candidates; this is not dataset accuracy.
 
 本人完成了课程框架中 TODO-01 至 TODO-09 的代码实现与整理，并在调试中修正了图像塔 CLS 输出中 pre-Norm 与 post-Norm 混用的问题；最终代码、运行结果和报告内容由本人复核确认。
 
-本实验在问题定位、仓库提交和交互学习分析代码过程中使用了 DeepSeek Harness 的 AI 助手。
+本实验在问题定位、代码理解、仓库提交过程中使用了 DeepSeek Harness 这一 Agent。
